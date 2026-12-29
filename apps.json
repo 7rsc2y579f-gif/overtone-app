@@ -1,0 +1,41 @@
+{
+  "name": "Overtone",
+  "identifier": "io.github.overtone.source",
+  "sourceURL": "https://raw.githubusercontent.com/7rsc2y579f-gif/overtone-app/main/apps.json",
+  "iconURL": "https://raw.githubusercontent.com/7rsc2y579f-gif/overtone-app/main/icon.png",
+  "apps": [
+    {
+      "name": "Overtone",
+      "bundleIdentifier": "io.github.overtone.ios",
+      "developerName": "Overtone",
+      "subtitle": "Your music and audiobooks",
+      "localizedDescription": "Plays your own music and turns your books into audiobooks.",
+      "iconURL": "https://raw.githubusercontent.com/7rsc2y579f-gif/overtone-app/main/icon.png",
+      "tintColor": "#F2B45C",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.0.2",
+          "buildVersion": "2",
+          "date": "2026-12-29T18:52:37Z",
+          "localizedDescription": "Audiobooks: parts without dialogue record again.",
+          "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.0.2/Overtone-2.0.2.ipa",
+          "size": 9564626,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Overtone plays the music from your own server."
+        }
+      },
+      "version": "2.0.2",
+      "versionDate": "2026-12-29T18:52:37Z",
+      "versionDescription": "Audiobooks: parts without dialogue record again.",
+      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.0.2/Overtone-2.0.2.ipa",
+      "size": 9564626
+    }
+  ],
+  "news": []
+}
