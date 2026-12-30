@@ -15,6 +15,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.7",
+          "buildVersion": "10",
+          "date": "2026-12-30T06:50:21Z",
+          "localizedDescription": "Classic look: artist page bar, playlist editing, account, taste bubbles, menus and settings closer to iOS 8.4.1",
+          "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.7/Overtone-2.1.7.ipa",
+          "size": 12356556,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.1.6",
           "buildVersion": "9",
           "date": "2026-12-30T06:31:18Z",
@@ -49,15 +58,6 @@
           "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.3/Overtone-2.1.3.ipa",
           "size": 11872293,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.1.2",
-          "buildVersion": "5",
-          "date": "2026-12-30T04:39:50Z",
-          "localizedDescription": "Classic remade after the iOS 8.4.1 Music app: new player, albums, artists and playlists in the cover's colour, My Music, New, tabs and Up Next.",
-          "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.2/Overtone-2.1.2.ipa",
-          "size": 11528544,
-          "minOSVersion": "26.0"
         }
       ],
       "appPermissions": {
@@ -66,11 +66,11 @@
           "NSLocalNetworkUsageDescription": "Overtone plays the music from your own server."
         }
       },
-      "version": "2.1.6",
-      "versionDate": "2026-12-30T06:31:18Z",
-      "versionDescription": "Playlist photos you can change, the same as on your PC. Choose Artists For You: tell it what you like and For You follows. Friends from your PC. Long names scroll in the player. Many details closer to iOS 8.4.",
-      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.6/Overtone-2.1.6.ipa",
-      "size": 12330757
+      "version": "2.1.7",
+      "versionDate": "2026-12-30T06:50:21Z",
+      "versionDescription": "Classic look: artist page bar, playlist editing, account, taste bubbles, menus and settings closer to iOS 8.4.1",
+      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.7/Overtone-2.1.7.ipa",
+      "size": 12356556
     }
   ],
   "news": []
