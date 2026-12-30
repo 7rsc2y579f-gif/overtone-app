@@ -15,6 +15,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.9",
+          "buildVersion": "12",
+          "date": "2026-12-30T07:16:09Z",
+          "localizedDescription": "The album cover now really reaches the top of the player",
+          "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.9/Overtone-2.1.9.ipa",
+          "size": 12405916,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.1.8",
           "buildVersion": "11",
           "date": "2026-12-30T07:00:53Z",
@@ -49,15 +58,6 @@
           "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.5/Overtone-2.1.5.ipa",
           "size": 12070113,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.1.4",
-          "buildVersion": "7",
-          "date": "2026-12-30T05:34:16Z",
-          "localizedDescription": "The Classic look now follows the 2015 Music app on every page: For You, albums, playlists, the player, search, Audiobooks, Friends and Settings.",
-          "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.4/Overtone-2.1.4.ipa",
-          "size": 11988647,
-          "minOSVersion": "26.0"
         }
       ],
       "appPermissions": {
@@ -66,11 +66,11 @@
           "NSLocalNetworkUsageDescription": "Overtone plays the music from your own server."
         }
       },
-      "version": "2.1.8",
-      "versionDate": "2026-12-30T07:00:53Z",
-      "versionDescription": "Edit a playlist: remove and reorder songs. The cover now reaches the top of the player",
-      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.8/Overtone-2.1.8.ipa",
-      "size": 12405392
+      "version": "2.1.9",
+      "versionDate": "2026-12-30T07:16:09Z",
+      "versionDescription": "The album cover now really reaches the top of the player",
+      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.9/Overtone-2.1.9.ipa",
+      "size": 12405916
     }
   ],
   "news": []
