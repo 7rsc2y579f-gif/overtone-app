@@ -15,6 +15,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.0",
+          "buildVersion": "3",
+          "date": "2026-12-30T03:42:05Z",
+          "localizedDescription": "Classic look redrawn on every screen, in white or black. iPod mode with a click wheel, Cover Flow and a Hold switch. Audiobooks and Settings match the Classic look too.",
+          "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.0/Overtone-2.1.0.ipa",
+          "size": 11261306,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.0.2",
           "buildVersion": "2",
           "date": "2026-12-29T18:52:37Z",
@@ -30,11 +39,11 @@
           "NSLocalNetworkUsageDescription": "Overtone plays the music from your own server."
         }
       },
-      "version": "2.0.2",
-      "versionDate": "2026-12-29T18:52:37Z",
-      "versionDescription": "Audiobooks: parts without dialogue record again.",
-      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.0.2/Overtone-2.0.2.ipa",
-      "size": 9564626
+      "version": "2.1.0",
+      "versionDate": "2026-12-30T03:42:05Z",
+      "versionDescription": "Classic look redrawn on every screen, in white or black. iPod mode with a click wheel, Cover Flow and a Hold switch. Audiobooks and Settings match the Classic look too.",
+      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.0/Overtone-2.1.0.ipa",
+      "size": 11261306
     }
   ],
   "news": []
