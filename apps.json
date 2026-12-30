@@ -15,6 +15,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.3",
+          "buildVersion": "6",
+          "date": "2026-12-30T05:15:00Z",
+          "localizedDescription": "Classic look rebuilt after the iPhone's old music app: new tabs, menus, pages, player and Settings. The iPod now opens from Settings.",
+          "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.3/Overtone-2.1.3.ipa",
+          "size": 11872293,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.1.2",
           "buildVersion": "5",
           "date": "2026-12-30T04:39:50Z",
@@ -57,11 +66,11 @@
           "NSLocalNetworkUsageDescription": "Overtone plays the music from your own server."
         }
       },
-      "version": "2.1.2",
-      "versionDate": "2026-12-30T04:39:50Z",
-      "versionDescription": "Classic remade after the iOS 8.4.1 Music app: new player, albums, artists and playlists in the cover's colour, My Music, New, tabs and Up Next.",
-      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.2/Overtone-2.1.2.ipa",
-      "size": 11528544
+      "version": "2.1.3",
+      "versionDate": "2026-12-30T05:15:00Z",
+      "versionDescription": "Classic look rebuilt after the iPhone's old music app: new tabs, menus, pages, player and Settings. The iPod now opens from Settings.",
+      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.3/Overtone-2.1.3.ipa",
+      "size": 11872293
     }
   ],
   "news": []
