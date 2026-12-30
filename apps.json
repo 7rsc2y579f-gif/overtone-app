@@ -15,6 +15,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.2",
+          "buildVersion": "5",
+          "date": "2026-12-30T04:39:50Z",
+          "localizedDescription": "Classic remade after the iOS 8.4.1 Music app: new player, albums, artists and playlists in the cover's colour, My Music, New, tabs and Up Next.",
+          "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.2/Overtone-2.1.2.ipa",
+          "size": 11528544,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.1.1",
           "buildVersion": "4",
           "date": "2026-12-30T04:15:40Z",
@@ -48,11 +57,11 @@
           "NSLocalNetworkUsageDescription": "Overtone plays the music from your own server."
         }
       },
-      "version": "2.1.1",
-      "versionDate": "2026-12-30T04:15:40Z",
-      "versionDescription": "New Classic look, like Apple in 2011 and 2012: silver bars, glossy black tabs, an album grid that opens in the cover's colours and a display for what is playing. iPod: its own tab, Shuffle in playlists and no status bar.",
-      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.1/Overtone-2.1.1.ipa",
-      "size": 11474501
+      "version": "2.1.2",
+      "versionDate": "2026-12-30T04:39:50Z",
+      "versionDescription": "Classic remade after the iOS 8.4.1 Music app: new player, albums, artists and playlists in the cover's colour, My Music, New, tabs and Up Next.",
+      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.2/Overtone-2.1.2.ipa",
+      "size": 11528544
     }
   ],
   "news": []
