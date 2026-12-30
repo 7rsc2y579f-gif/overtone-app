@@ -15,6 +15,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.1",
+          "buildVersion": "4",
+          "date": "2026-12-30T04:15:40Z",
+          "localizedDescription": "New Classic look, like Apple in 2011 and 2012: silver bars, glossy black tabs, an album grid that opens in the cover's colours and a display for what is playing. iPod: its own tab, Shuffle in playlists and no status bar.",
+          "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.1/Overtone-2.1.1.ipa",
+          "size": 11474501,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.1.0",
           "buildVersion": "3",
           "date": "2026-12-30T03:42:05Z",
@@ -39,11 +48,11 @@
           "NSLocalNetworkUsageDescription": "Overtone plays the music from your own server."
         }
       },
-      "version": "2.1.0",
-      "versionDate": "2026-12-30T03:42:05Z",
-      "versionDescription": "Classic look redrawn on every screen, in white or black. iPod mode with a click wheel, Cover Flow and a Hold switch. Audiobooks and Settings match the Classic look too.",
-      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.0/Overtone-2.1.0.ipa",
-      "size": 11261306
+      "version": "2.1.1",
+      "versionDate": "2026-12-30T04:15:40Z",
+      "versionDescription": "New Classic look, like Apple in 2011 and 2012: silver bars, glossy black tabs, an album grid that opens in the cover's colours and a display for what is playing. iPod: its own tab, Shuffle in playlists and no status bar.",
+      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.1/Overtone-2.1.1.ipa",
+      "size": 11474501
     }
   ],
   "news": []
