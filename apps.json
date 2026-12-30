@@ -15,6 +15,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.2.0",
+          "buildVersion": "13",
+          "date": "2026-12-30T07:30:44Z",
+          "localizedDescription": "iPod mode with the full menus of the original: Videos, Photos, Extras (clocks, calendar, contacts, alarms, games, notes, screen lock, stopwatch), Genius, On-The-Go, star ratings, lyrics on the wheel, EQ, search and volume limit.",
+          "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.2.0/Overtone-2.2.0.ipa",
+          "size": 12760128,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.1.9",
           "buildVersion": "12",
           "date": "2026-12-30T07:16:09Z",
@@ -49,28 +58,23 @@
           "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.6/Overtone-2.1.6.ipa",
           "size": 12330757,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.1.5",
-          "buildVersion": "8",
-          "date": "2026-12-30T05:53:41Z",
-          "localizedDescription": "Classic look closer to the iOS 8.4 Music app: playlists, Account, For You, New, Radio, player and tab bar",
-          "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.5/Overtone-2.1.5.ipa",
-          "size": 12070113,
-          "minOSVersion": "26.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "Overtone plays the music from your own server."
+          "NSAlarmKitUsageDescription": "The iPod sets the alarms you create in Extras.",
+          "NSCalendarsFullAccessUsageDescription": "The iPod shows your events in Extras. They never leave this iPhone.",
+          "NSContactsUsageDescription": "The iPod lists your contacts in Extras. They never leave this iPhone.",
+          "NSLocalNetworkUsageDescription": "Overtone plays the music from your own server.",
+          "NSPhotoLibraryUsageDescription": "The iPod shows your photos and videos on its screen. They never leave this iPhone."
         }
       },
-      "version": "2.1.9",
-      "versionDate": "2026-12-30T07:16:09Z",
-      "versionDescription": "The album cover now really reaches the top of the player",
-      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.9/Overtone-2.1.9.ipa",
-      "size": 12405916
+      "version": "2.2.0",
+      "versionDate": "2026-12-30T07:30:44Z",
+      "versionDescription": "iPod mode with the full menus of the original: Videos, Photos, Extras (clocks, calendar, contacts, alarms, games, notes, screen lock, stopwatch), Genius, On-The-Go, star ratings, lyrics on the wheel, EQ, search and volume limit.",
+      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.2.0/Overtone-2.2.0.ipa",
+      "size": 12760128
     }
   ],
   "news": []
