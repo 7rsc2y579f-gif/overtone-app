@@ -15,6 +15,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.5",
+          "buildVersion": "8",
+          "date": "2026-12-30T05:53:41Z",
+          "localizedDescription": "Classic look closer to the iOS 8.4 Music app: playlists, Account, For You, New, Radio, player and tab bar",
+          "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.5/Overtone-2.1.5.ipa",
+          "size": 12070113,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "2.1.4",
           "buildVersion": "7",
           "date": "2026-12-30T05:34:16Z",
@@ -49,15 +58,6 @@
           "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.1/Overtone-2.1.1.ipa",
           "size": 11474501,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "2.1.0",
-          "buildVersion": "3",
-          "date": "2026-12-30T03:42:05Z",
-          "localizedDescription": "Classic look redrawn on every screen, in white or black. iPod mode with a click wheel, Cover Flow and a Hold switch. Audiobooks and Settings match the Classic look too.",
-          "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.0/Overtone-2.1.0.ipa",
-          "size": 11261306,
-          "minOSVersion": "26.0"
         }
       ],
       "appPermissions": {
@@ -66,11 +66,11 @@
           "NSLocalNetworkUsageDescription": "Overtone plays the music from your own server."
         }
       },
-      "version": "2.1.4",
-      "versionDate": "2026-12-30T05:34:16Z",
-      "versionDescription": "The Classic look now follows the 2015 Music app on every page: For You, albums, playlists, the player, search, Audiobooks, Friends and Settings.",
-      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.4/Overtone-2.1.4.ipa",
-      "size": 11988647
+      "version": "2.1.5",
+      "versionDate": "2026-12-30T05:53:41Z",
+      "versionDescription": "Classic look closer to the iOS 8.4 Music app: playlists, Account, For You, New, Radio, player and tab bar",
+      "downloadURL": "https://github.com/7rsc2y579f-gif/overtone-app/releases/download/v2.1.5/Overtone-2.1.5.ipa",
+      "size": 12070113
     }
   ],
   "news": []
